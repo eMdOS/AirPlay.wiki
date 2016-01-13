@@ -1,5 +1,3 @@
-## Usage Examples
-
 ### Using Protocol Extension and Constraint
 
 Assuming we have a class called `Player` which extends from `UIViewController`.
