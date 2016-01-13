@@ -1,10 +1,10 @@
 # AirPlay
 
-## Example
+## Usage Example
 
 ### Using Protocol Extension and Constraint
 
-Assuming we have a class called `Player` which extends from `UIViewController`...
+Assuming we have a class called `Player` which extends from `UIViewController`.
 
 `AirPlayCastable` protocol:
 
